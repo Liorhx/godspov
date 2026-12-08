@@ -1,0 +1,17 @@
+{
+  "_note": "SAMPLE ONLY (placeholder words, hand-made timings) so the starter plans and typechecks. Replace with your aligner's output.",
+  "turns": [
+    {"turn": 1, "speaker": "boy", "words": [
+      {"w": "Bhagwan,", "t": 0.30, "end": 0.80}, {"w": "ye", "t": 0.85, "end": 1.00}, {"w": "vrat", "t": 1.05, "end": 1.40},
+      {"w": "itna", "t": 1.45, "end": 1.75}, {"w": "mushkil", "t": 1.80, "end": 2.25}, {"w": "kyun", "t": 2.30, "end": 2.60},
+      {"w": "hai?", "t": 2.65, "end": 3.00}]},
+    {"turn": 2, "speaker": "krishna", "words": [
+      {"w": "Mushkil?", "t": 3.50, "end": 4.00}, {"w": "Tumhari", "t": 4.10, "end": 4.50}, {"w": "thali", "t": 4.55, "end": 4.90},
+      {"w": "mein", "t": 4.95, "end": 5.15}, {"w": "toh", "t": 5.20, "end": 5.40}, {"w": "poora", "t": 5.45, "end": 5.80},
+      {"w": "buffet", "t": 5.85, "end": 6.30}, {"w": "hai.", "t": 6.35, "end": 6.70}]},
+    {"turn": 3, "speaker": "krishna", "words": [
+      {"w": "Bhakti", "t": 7.30, "end": 7.80}, {"w": "pet", "t": 7.85, "end": 8.10}, {"w": "se", "t": 8.15, "end": 8.30},
+      {"w": "nahi,", "t": 8.35, "end": 8.80}, {"w": "bhaav", "t": 9.10, "end": 9.50}, {"w": "se", "t": 9.55, "end": 9.70},
+      {"w": "hoti", "t": 9.75, "end": 10.10}, {"w": "hai.", "t": 10.15, "end": 10.60}]}
+  ]
+}
